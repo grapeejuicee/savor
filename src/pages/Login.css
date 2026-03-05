@@ -1,0 +1,59 @@
+.loginpage {
+  width: 250px;
+  margin: 100px auto;
+  padding: 30px 40px;
+  background-color: #0b1f0b;
+  box-shadow: 0px 4px 15px rgba(31, 31, 31, 0.1);
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  border-radius: 20px;
+}
+
+.loginpage h2 {
+  margin-bottom: 15px;
+  color: white;
+}
+
+.loginpage form input {
+  width: 100%;
+  padding: 12px 10px;
+  margin: 10px 0;
+  border: 1px solid #1a3a1a;
+  border-radius: 6px;
+  font-size: 16px;
+  background-color:#0b1f0b ;
+  color: white;
+}
+
+.loginpage form input:focus {
+  outline: none;
+  border: 1px solid #c0e6c0;
+  box-shadow: 0 0 5px #c0e6c0(108, 99, 255, 0.5);
+}
+
+.loginpage form button {
+  width: 50%;
+  padding: 12px;
+  margin-top: 20px;
+  background-color: #4caf50;
+  border: none;
+  border-radius: 20px;
+  color: white;
+  transition: all 0.3s ease-out;
+  cursor: pointer;
+}
+
+.loginpage form button:hover{
+  transform: scale(1.1);
+  background-color: #388e3c;
+}
+.noaccount{
+  color: gray;
+  margin-bottom: 10px;
+}
+
+.noaccount a{
+  color: #b0d6b0;
+  
+}
+
